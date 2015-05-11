@@ -1,5 +1,9 @@
 #How to Build
 
+Install:
+1. Visual Leak Detector for Visual C++
+   https://vld.codeplex.com
+
 # How to include games database
 
 a) Open [Game Settings] tab -> [Default Settings for Most Popular Games] tab

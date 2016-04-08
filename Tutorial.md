@@ -42,11 +42,11 @@ Install:
 
 # How to include games database
 
-a) Open [Game Settings] tab -> [Default Settings for Most Popular Games] tab
-b) Press "Import..." button, and import latest x360ce.gdb file.
-c) Press "Export..." button
-d) Select Save as Type: Compressed Game Settings (*.xml.gz)
-e) Save to c:\Projects\TocaEdit\x360ce.App\Resources\x360ce_Games.xml.gz
+1. Open [Game Settings] tab -> [Default Settings for Most Popular Games] tab
+2. Press "Import..." button, and import latest x360ce.gdb file.
+3. Press "Export..." button
+4. Select Save as Type: Compressed Game Settings (*.xml.gz)
+5. Save to c:\Projects\TocaEdit\x360ce.App\Resources\x360ce_Games.xml.gz
 
 Building Application will include x360ce_Games.xml.gz as internal resource.
 

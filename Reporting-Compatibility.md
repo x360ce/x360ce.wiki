@@ -1,4 +1,4 @@
-For games NOT listed in the Game [Compatibility List](CompatibilityList.md)
+For games NOT listed in the Game [Compatibility List](https://github.com/x360ce/x360ce/wiki/Compatibility-List)
 
 As of r574, compatibility is very different, this guide will detail how to report which hookmasks work for which games, how to use the hookmasks and I will compile update the Compatibility page over time.
 

@@ -75,7 +75,7 @@ Many games will work even without any of the above set, It would be good to know
 
 
 # Rules:
-  1. [This thread](http://forums.ngemu.com/showthread.php?t=155113) is specifically for reporting games found to be compatible. You can also use our Issue Tracker
+  1. [This thread](http://ngemu.com/threads/report-game-compatibility-here.155113/) is specifically for reporting games found to be compatible. You can also use our Issue Tracker
   1. When reporting game compatibility, the HookMask(s) used, full game title and executable name are required for adding to the GDB.
   1. If you find a game crashing that is listed in the compatibility list, its likely not the wrapper, but an issue with your controllers drivers - particularly if it uses an obscure (probably bad) Force Feedback driver. Start your **own** thread or report the issue to the issue tracker.
   1. If a game is not working with any settings, start a thread of your own or report it to the issue tracker.

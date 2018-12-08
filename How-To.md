@@ -114,3 +114,15 @@ or
     Visual Studio will copy 'x360ce' debug files (*.dll, *.pdb) to Application's debug folder and starts debugging.
 
 Build x360ce project in Debug x86
+
+# How to Fix Visual Studio Designer error
+
+If Visual Studio designer fails to open x360ce.App form:
+
+[[Images/DesignerError.png]]
+
+Then close the form, switch Solution Platform to "Any CPU"
+
+[[Images/DesignerAnyCpu.png]]
+
+Rebuild project and open same form again.

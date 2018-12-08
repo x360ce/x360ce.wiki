@@ -4,7 +4,7 @@ To update the gdb, [save this page over the top of your gdb](https://github.com/
 
 # HookMode
 
-Items in these lists are in need of testing with the new hookmask system
+Items in these lists are in need of testing with the new hookmask system (DO NOT ADD TO THE HOOK MODE SECTIONS)
 
 ## Normal Mode
 
@@ -95,6 +95,7 @@ This is the new system utilised by r574+
   1. Batman Arkham City (uses xinput9_1_0.dll)
   1. Batman Arkham Origins
   1. Battlefield 3 (uses xinput9_1_0.dll)
+  1. Before the Echo
   1. BioHazard 6 (needs dinput8.dll)
   1. BioShock Infinite
   1. Blade Kitten
@@ -107,6 +108,7 @@ This is the new system utilised by r574+
   1. Call of Duty Ghosts (64bit only)
   1. Call of Juarez: Gunslinger
   1. Capsized (If using Type 2 rumble, increase motor duration to 500)
+  1. Carmageddon Max Damage
   1. Carmageddon Reincarnation
   1. Castle Crashers
   1. Castlevania: Lords of Shadow – Ultimate Edition
@@ -123,10 +125,13 @@ This is the new system utilised by r574+
   1. DmC - Devil May Cry
   1. Dragon Age: Inquisition (uses xinput9_1_0.dll) (64bit only)
   1. Dragon Ball Xenoverse
+  1. Dragon Ball Xenoverse 2
   1. DuckTales Remastered
   1. Dungeon Defenders
   1. Dust: An Elysian Tail
   1. Elder Scrolls V, The - Skyrim
+  1. Elite: Dangerous (uses xinput9_1_0.dll) (32bit and 64bit executables)
+  1. Elite: Dangerous Combat Training
   1. Enslaved: Odyssey to the West
   1. Evil Within, The (64bit only)
   1. Far Cry 2
@@ -151,6 +156,7 @@ This is the new system utilised by r574+
   1. How to Survive
   1. Injustice: Gods Among Us Ultimate Edition
   1. Just Cause 2
+  1. Just Cause 3 (uses xinput9_1_0.dll)
   1. L.A. Noire
   1. Lara Croft and the Guardian of Light(uses xinput9_1_0.dll)
   1. LEGO Indiana Jones: The Original Adventures
@@ -167,8 +173,11 @@ This is the new system utilised by r574+
   1. NBA 2k13
   1. NBA 2k14
   1. NBA 2k15
+  1. Need For Speed 16 (uses xinput9_1_0.dll) (64bit only) (requires clearing all the Dinput mapped buttons)
   1. Need For Speed Most Wanted 2012
+  1. Nuclear Throne
   1. Outlast (32bit and 64bit executables, defaults to 64bit on 64bit OS)
+  1. Pang
   1. Penny Arcade's On the Rain-Slick Precipice of Darkness 3
   1. Penny Arcade's On the Rain-Slick Precipice of Darkness 4
   1. Pro Evolution Soccer 2010 (uses xinput1_1.dll)
@@ -178,6 +187,7 @@ This is the new system utilised by r574+
   1. Remember Me
   1. Resident Evil 6 (needs dinput8.dll)
   1. Ring Runner
+  1. Rise of the Tomb Rider 
   1. Rise of the Triad (2013)
   1. Rogue Legacy
   1. Rusty Hearts (uses xinput9_1_0.dll and xinput1_3.dll)
@@ -194,6 +204,8 @@ This is the new system utilised by r574+
   1. Sonic & All-Stars Racing Transformed
   1. Sonic Generations
   1. Sonic the Hedgehog 4 EP 1
+  1. Spelunky
+  1. Starwhal
   1. Street Fighter IV
   1. Street Fighter x Tekken
   1. Sudeki (Steam) (uses xinput1_2.dll)
@@ -206,6 +218,7 @@ This is the new system utilised by r574+
   1. Tiny Brains
   1. Titanfall (32bit and 64bit executables, defaults to 64bit on 64bit OS)
   1. Tomb Raider(2013) (uses xinput9_1_0.dll)
+  1. TowerFall Ascension
   1. Trine (If using Type 2 rumble, increase motor duration to 500)
   1. Trine 2 (If using Type 2 rumble, increase motor duration to 500)
   1. Trine 3 (If using Type 2 rumble, increase motor duration to 500)
@@ -239,12 +252,16 @@ This is the new system utilised by r574+
   1. Assassin's Creed Unity (Hook\_DI + HookVIDPID + HookName) (64bit only)
   1. Baconing, The (HookLL + HookCOM)
   1. Burnout Paradise - The Ultimate Box (HookCOM + HookDI + HookVIDPID + HookName)
+  1. Carmageddon Max Damage (HookCOM + HookDI + HookVIDPID) (uses xinput9_1_0.dll)
+  1. Carmageddon Reincarnation (HookCOM + HookDI + HookVIDPID) (uses xinput9_1_0.dll)
   1. FIFA 14 (HookCOM + HookDI + HookVIDPID + HookName)
+  1. Final Fantasy - FFX & FFX-2 HD Remastered (HookCOM + HookDI + HookVIDPID) (uses xinput9_1_0.dll) (Requires Untitled Project X)
   1. Final Fantasy XIV: A Realm Reborn (HookCOM + HookDI + HookVIDPID) (DirectX 11 client is 64bit only)
   1. I Am Alive (HookCOM + HookDI + HookVIDPID) (uses xinput9_1_0.dll)
   1. Kane & Lynch - Dead Men (HookCOM + HookDI + HookVIDPID + HookName)
   1. Metal Gear Solid V: Ground Zeroes (HookCOM + Hook\_DI + HookVIDPID) (64bit only)
   1. Need for Speed: Rivals (HookCOM + HookDI + HookVIDPID) (uses xinput9_1_0.dll) (32bit and 64bit executables, always uses 64bit on 64bit OS)
+  1. Rocket League (HookCOM + HookDI + HookVIDPID + HookSA)
   1. Slam Bolt Scrappers (HookCOM + HookDI + HookVIDPID)
   1. Teenage Mutant Ninja Turtles: Out of Shadows (HookCOM + HookDI + HookVIDPID)
   1. Tom Clancy's H.A.W.X (HookCOM + HookDI + HookVIDPID)

@@ -13,9 +13,9 @@ OPTIONS -> CONTROLLER -> ENABLE CONTROLLER: *ONLY GAMEPADS*
 
 ## Install and Use Instructions
 
-1. Download Xbox 360 Controller Emulator (32-bit will work on a 64-bit Windows too, because it contains all required 64-bit files):
+1. Download latest Xbox 360 Controller Emulator (One file for 32-bit and 64-bit Windows) from:
 
-[x360ce 4.8.0.14 Alpha (32/64-bit) Download - x360ce.zip](https://github.com/x360ce/x360ce/releases/download/4.8.0.14/x360ce.zip)
+[x360ce 4.x.x.x - x360ce.zip](https://github.com/x360ce/x360ce/releases)
 
 2. Extract ZIP file and launch x360ce.exe file.
 

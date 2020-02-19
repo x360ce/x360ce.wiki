@@ -279,9 +279,9 @@ This is the new system utilised by r574+
 
 ### Incompatible:
 
-  1. Unity Engine titles. Most of these games only utilise xinput to trigger vibration events while all input detection is performed via RawInput. Unfortunately this poses issues as
-    1. Controller calibration is ignored via RawInput.
-    1. Unity Engine needs to profile every gamepad hardware and its driver for RawInput to actually work with them.
+  1. Unity Engine titles. Most of these games only utilise xinput to trigger vibration events while all input detection is performed via RawInput. Unfortunately this poses issues as:
+     1. Controller calibration is ignored via RawInput.
+     1. Unity Engine needs to profile every gamepad hardware and its driver for RawInput to actually work with them.
 
 ## Reporting Compatibility / Incompatibility
 > You can report compatible games or games that have issues in 2 ways

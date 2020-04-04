@@ -261,6 +261,7 @@ This is the new system utilised by r574+
   1. Kane & Lynch - Dead Men (HookCOM + HookDI + HookVIDPID + HookName)
   1. Metal Gear Solid V: Ground Zeroes (HookCOM + Hook\_DI + HookVIDPID) (64bit only)
   1. Need for Speed: Rivals (HookCOM + HookDI + HookVIDPID) (uses xinput9_1_0.dll) (32bit and 64bit executables, always uses 64bit on 64bit OS)
+  1. Divinity Original Sins 2 (HookCOM + HookDI + HookVIDPID) (uses 1.4)
   1. Rocket League (HookCOM + HookDI + HookVIDPID + HookSA)
   1. Slam Bolt Scrappers (HookCOM + HookDI + HookVIDPID)
   1. Teenage Mutant Ninja Turtles: Out of Shadows (HookCOM + HookDI + HookVIDPID)

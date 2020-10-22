@@ -1,49 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<title>How to remove HID Guardian</title>
-	<meta http-equiv="cache-control" content="max-age=0" />
-	<meta http-equiv="cache-control" content="no-cache" />
-	<meta http-equiv="expires" content="0" />
-	<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT" />
-	<meta http-equiv="pragma" content="no-cache" />
-	<style type="text/css">
-		:root {
-			/* Main color by lightness percent */
-			--main-30-color: #2A496F;
-			--main-50-color: #467AB9;
-			--main-70-color: #90AFD5;
-			--main-90-color: #DAE4F1;
-		}
-
-		p {
-			padding: 8px 0 8px 0;
-			margin: 0 0 0 0;
-		}
-
-		li {
-			padding: 2px 0 2px 0;
-			margin: 0 0 0 0;
-		}
-
-		ol {
-			padding: 4px 0 4px 16px;
-			margin: 0 0 0 0;
-		}
-
-		ul {
-			padding: 4px 0 4px 16px;
-			margin: 0 0 0 0;
-		}
-
-		.Head {
-			border-bottom: 1px solid #4F81BD;
-		}
-
-		.Body {
-			padding: 16px 16px 16px 16px; width: 960px;
-		}
-	</style>
 </head>
 <body>
 	<div class="Head">

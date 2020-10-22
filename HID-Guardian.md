@@ -32,7 +32,7 @@
 				Navigate to the following file location D:\Windows\System32\config<br />
 				<span style="color: darkgray">NOTE: Original system drive letter could be different.</span><br />
 				Select the "<b>SYSTEM</b>" file that has no file extension.<br />
-				<span style="color: darkgray">NOTE: You can make backup by copying and pasting this file somwhere else.</span><br />
+				<span style="color: darkgray">NOTE: You can make backup by copying and pasting this file somewhere else. You can modify SYSTEM file on another computer by loading it into Registry Editor too.</span><br />
 				<p><img src="Images/HG_Step_2b.png" width="512" height="384" /></p>
 			</li>
 			<li>

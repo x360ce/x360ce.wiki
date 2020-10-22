@@ -7,11 +7,11 @@
 		<h2>How to remove HID Guardian</h2>
 	</div>
 	<div class="Body">
-		<p style="color: darkred; font-weight: bold;">IMPORTANT !!! Please read before installing HID Guardian !!!</p>
+		<p style="color:#800000; font-weight: bold;">IMPORTANT !!! Please read before installing HID Guardian !!!</p>
 		<p>Purpose of HID Guardian is to hide original controllers from games, so that only virtual controllers are visible.</p>
 		<p>[Install] HID Guardian only if original controller prevents virtual controller functioning properly in the game.</p>
 		<p>Use [Uninstall] button if you want to remove HID Guardian.</p>
-		<p style="color: darkred;">DO NOT attempt to remove HID Guardian by simply deleting it from Device Manager. This could result in loosing access to your Mouse and Keyboard and you will be forced to follow Manual Uninstall Instructions below.</p>
+		<p style="color:#800000;">DO NOT attempt to remove HID Guardian by simply deleting it from Device Manager. This could result in loosing access to your Mouse and Keyboard and you will be forced to follow Manual Uninstall Instructions below.</p>
 		<h3>How to uninstall HID Guardian if Keyboard or Mouse stopped working</h3>
 		<ol>
 			<li>

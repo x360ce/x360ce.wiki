@@ -11,8 +11,8 @@
 <p>Purpose of HID Guardian is to hide original controllers from games, so that only virtual controllers are visible.</p>
 <p>Install HID Guardian only if original controller prevents virtual controller to function properly in the game.</p>
 
-* Install: Run Xbox 360 Controller Emulator as an Administrator ► Options tab ► Virtual Device tab ► HID Guardian Install button.
-* Uninstall: Run Xbox 360 Controller Emulator as an Administrator ► Options tab ► Virtual Device tab ► HID Guardian Uninstall button.
+* Install: Run Xbox 360 Controller Emulator ► Options tab ► Virtual Device tab ► HID Guardian Install button.
+* Uninstall: Run Xbox 360 Controller Emulator ► Options tab ► Virtual Device tab ► HID Guardian Uninstall button.
 
 <p style="color:#800000;">DO NOT attempt to remove HID Guardian by simply deleting it from Device Manager. This could result in loosing access to your Mouse and Keyboard and you will be forced to follow Manual Uninstall Instructions below.</p>
 		<h3>How to remove HID Guardian if access to your Mouse and Keyboard is lost</h3>

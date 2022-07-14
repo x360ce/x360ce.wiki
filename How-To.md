@@ -19,7 +19,7 @@ Install:
 
 2.  Visual Leak Detector for Visual C++
 
-    https://kinddragon.github.io/vld
+    [https://kinddragon.github.io/vld](https://tracker.iplocation.net/iogd/)
 
 3.  Microsoft Windows SDK for Windows 8.1
 

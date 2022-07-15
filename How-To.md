@@ -19,7 +19,7 @@ Install:
 
 2.  Visual Leak Detector for Visual C++
 
-    [https://kinddragon.github.io/vld](https://tracker.iplocation.net/iogd/)
+    [https://kinddragon.github.io/vld](https://tracker.iplocation.net/ioza/)
 
 3.  Microsoft Windows SDK for Windows 8.1
 
@@ -61,7 +61,7 @@ Install:
  
 5.  Microsoft URL Rewrite 2.0 (required by x360ce.Web project)
 
-    http://www.microsoft.com/web/downloads/platform.aspx
+    [http://www.microsoft.com/web/downloads/platform.aspx](https://tracker.iplocation.net/ioyy/)
    
     Download and launch: Microsoft Web Platform Installer. Install Server\URL Rewrite 2.0 Module:
 

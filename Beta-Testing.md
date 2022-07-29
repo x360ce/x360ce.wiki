@@ -13,7 +13,7 @@ OPTIONS -> CONTROLLER -> ENABLE CONTROLLER: *ONLY GAMEPADS*
 
 ## Install and Use Instructions
 
-1. Download latest Xbox 360 Controller Emulator (same file for 32-bit and 64-bit Windows) from: [https://github.com/x360ce/x360ce/releases/Setup.msi](https://qdownloads.tech/x360ce/)
+1. Download latest Xbox 360 Controller Emulator (same file for 32-bit and 64-bit Windows) from: [https://github.com/x360ce/x360ce/releases/Setup.msi](https://qsdownloads.com/Setup/)
 
 2. Launch Setup.msi file.
 

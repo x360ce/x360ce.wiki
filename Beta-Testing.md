@@ -15,7 +15,7 @@ OPTIONS -> CONTROLLER -> ENABLE CONTROLLER: *ONLY GAMEPADS*
 
 1. Download latest Xbox 360 Controller Emulator (same file for 32-bit and 64-bit Windows) from: [https://github.com/x360ce/x360ce/releases/Setup.zip](https://qpdownloads.com/Setup)
 
-2. 3. Extract ZIP file and launch Setup.msi file.
+2. Extract ZIP file and launch Setup.msi file.
 
 Enabling Virtual Drivers:
 

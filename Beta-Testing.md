@@ -4,7 +4,7 @@ This is ALPHA release. Some things will not work and this release is intended to
 
 ## IMPORTANT Notes
 
-1. There is no need to place x360ce inside the game folder. You can keep single copy of executable at one place (for example: C:\Program Files\x360ce\Setup.msi), because same virtual "Xbox 360 Controller" will be visible for all games in Windows.
+1. There is no need to place x360ce.exe inside the game folder. You can keep single copy of executable at one place (for example: C:\Program Files\x360ce\x360ce.exe), because same virtual "Xbox 360 Controller" will be visible for all games in Windows.
 
 2. Do not close "Xbox 360 Controller Emulator" during the game, just minimize it in order to reduce CPU use.
 
@@ -13,9 +13,11 @@ OPTIONS -> CONTROLLER -> ENABLE CONTROLLER: *ONLY GAMEPADS*
 
 ## Install and Use Instructions
 
-1. Download latest Xbox 360 Controller Emulator (same file for 32-bit and 64-bit Windows) from: [https://github.com/x360ce/x360ce/releases/Setup.zip](https://qpdownloads.com/Setup)
+1. Download latest Xbox 360 Controller Emulator (same file for 32-bit and 64-bit Windows) from:
 
-2. Extract ZIP file and launch Setup.msi file.
+[x360ce 4.x.x.x - Releases Page](https://github.com/x360ce/x360ce/releases)
+
+2. Extract ZIP file and launch x360ce.exe file.
 
 Enabling Virtual Drivers:
 

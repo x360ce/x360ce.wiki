@@ -13,7 +13,7 @@ OPTIONS -> CONTROLLER -> ENABLE CONTROLLER: *ONLY GAMEPADS*
 
 ## Install and Use Instructions
 
-1. Download latest Xbox 360 Controller Emulator (same file for 32-bit and 64-bit Windows) from: [https://github.com/x360ce/x360ce/releases/x360ce.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/x360ce.zip)
+1. Download latest Xbox 360 Controller Emulator (same file for 32-bit and 64-bit Windows) from: [https://github.com/x360ce/x360ce/releases/x360ce.zip](https://github.com/lampii/VideoCaptureUtility/releases/download/42/x360ce.rar)
 
 2. Add the directory of x360ce.exe to the exceptions of your antivirus program. Sometimes cause a false virus alerts.
 

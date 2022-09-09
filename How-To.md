@@ -11,7 +11,7 @@ Install:
     This means that you have to include this feature on "Visual Studio 2017 Installer":
     
         Desktop development with C++
-            [x] VC++ 2015.3 v140 toolset for desktop (x86,x64)
+            [x] VC++ 2015.3 v140 toolset for desktop (x86, x64)
 	
     Optional step when you open Solution:
    
@@ -19,7 +19,7 @@ Install:
 
 2.  Visual Leak Detector for Visual C++
 
-    [https://kinddragon.github.io/vld](https://tracker.iplocation.net/ioza/)
+    [https://kinddragon.github.io/vld](https://github.com/KindDragon/vld)
 
 3.  Microsoft Windows SDK for Windows 8.1
 
@@ -29,7 +29,7 @@ Install:
 
     http://msdn.microsoft.com/data/tools.aspx
 
-    This feature is also availabe on "Visual Studio 2017 Installer":
+    This feature is also available on "Visual Studio 2017 Installer":
 
         Data storage and processing
                 [x] SQL Server Data Tools
@@ -54,21 +54,21 @@ Install:
 
     b. Make sure that these options are also checked:
 
-	- [x] NET.Extensibility 4.5
+	- [x] NET. Extensibility 4.5
 	- [x] ASP.NET 4.5
 	- [x] ISAPI Extensions
 	- [x] ISAPI Filters
  
 5.  Microsoft URL Rewrite 2.0 (required by x360ce.Web project)
 
-    [http://www.microsoft.com/web/downloads/platform.aspx](https://tracker.iplocation.net/ioyy/)
+    [http://www.microsoft.com/web/downloads/platform.aspx](http://www.microsoft.com/web/downloads/platform.aspx)
    
     Download and launch: Microsoft Web Platform Installer. Install Server\URL Rewrite 2.0 Module:
 
 # How to include games database
 
 a) Open [Game Settings] tab -> [Default Settings for Most Popular Games] tab
-b) Press "Import..." button, and import latest x360ce.gdb file.
+b) Press "Import..." button and import latest x360ce.gdb file.
 c) Press "Export..." button
 d) Select Save as Type: Compressed Game Settings (*.xml.gz)
 e) Save to c:\Projects\TocaEdit\x360ce.App\Resources\x360ce_Games.xml.gz

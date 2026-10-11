@@ -1,1 +1,1 @@
-      
+The source of this wiki is the [docs](https://github.com/x360ce/x360ce/tree/master/docs) folder of the repository, published here from commit [e1d654df](https://github.com/x360ce/x360ce/commit/e1d654dfb398b67a9bd45b7947bd2ce89aa3fd9d). Change a page there: a change made in the wiki is overwritten by the next publish.

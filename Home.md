@@ -1,25 +1,34 @@
-How to checkout Solution and Wiki pages as SVN:
+# x360ce Documentation
 
-1. Create Folder C:\Projects\x360ce
-2. Create _x360ce_clone_as_SVN.bat_ file inside this folder with this content:
+Xbox 360 Controller Emulator. These pages are the source the application itself shows — the
+help inside the program is rendered from the same Markdown, so there is one copy of every
+document and no second version to keep in step. The project wiki is published from them each
+time a release reaches `master`, so a page is changed here, never in the wiki.
 
-```batchfile
-::-------------------------------------------------------------
-:: Checkout project as SVN
-::-------------------------------------------------------------
-SET company=x360ce
-SET solution=x360ce
-::-------------------------------------------------------------
-SET prg="%ProgramFiles%\TortoiseSVN\bin\svn.exe"
-IF NOT EXIST %prg% SET prg="%ProgramFiles(x86)%\TortoiseSVN\bin\svn.exe"
-IF NOT EXIST %prg% SET prg="%ProgramW6432%\TortoiseSVN\bin\svn.exe"
-:: Checkout Solution.
-%prg% checkout https://github.com/%company%/%solution%.git/trunk ".\%solution%"
-:: Checkout WIKI pages.
-%prg% checkout https://github.com/%company%/%solution%.wiki.git/trunk "%solution%.wiki"
-:: Checkout Externals.
-%prg% checkout https://github.com/TsudaKageyu/minhook.git/trunk "%solution%\MinHook"
-PAUSE
-```
+## Using the application
 
-3. Start _x360ce_clone_as_SVN.bat_ file.
+| Page | For |
+| --- | --- |
+| [Help.v4](Help.v4) | Version 4.x, which creates a virtual controller through ViGEmBus. Includes the full expressions reference. |
+| [Help.v3](Help.v3) | Version 3.x, which replaces the game's XInput library and runs from the game folder. |
+| [Help.ForceFeedback](Help.ForceFeedback) | Which motor a game uses for what, as the Force Feedback page shows it. |
+| [Help.HidGuardian](Help.HidGuardian) | Removing the obsolete HID Guardian, and how to recover if keyboard and mouse stop working. |
+| [Help.AiAssistants](Help.AiAssistants) | Letting an AI assistant set up x360ce, with a worked example, and checking what it did. |
+| [Help.WheelCentering](Help.WheelCentering) | How a real car centres its steering wheel, with measured values, and how the Wheel tab's centering spring copies it. |
+
+## For the project
+
+| Page | For |
+| --- | --- |
+| [HowToBuild](HowToBuild) | Setting up IIS to host the x360ce website. |
+| [TODO](TODO) | Known issues and requested features. |
+
+## Which version do I want?
+
+Version 4 is the current one. It creates a virtual Xbox 360 controller that Windows and every
+game can see, so it does not have to sit in the game folder and does not replace any file
+belonging to the game.
+
+Version 3 is the older approach: it puts its own XInput library beside the game executable so
+the game loads that instead of the real one. It is still useful where the virtual bus driver
+cannot be installed.

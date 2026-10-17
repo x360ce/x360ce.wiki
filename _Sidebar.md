@@ -5,5 +5,6 @@
 - [Help.HidGuardian](Help.HidGuardian)
 - [Help.AiAssistants](Help.AiAssistants)
 - [Help.WheelCentering](Help.WheelCentering)
+- [Help.Plugins](Help.Plugins)
 - [HowToBuild](HowToBuild)
 - [TODO](TODO)

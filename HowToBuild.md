@@ -18,7 +18,7 @@ Make sure that these options are also checked:
 - [v] ISAPI Extensions
 - [v] ISAPI Filters
 
-![Windows Features dialog: Internet Information Services expanded, with .NET Extensibility 4.5, ASP.NET 4.5, ISAPI Extensions and ISAPI Filters ticked](https://raw.githubusercontent.com/x360ce/x360ce/e1d654dfb398b67a9bd45b7947bd2ce89aa3fd9d/docs/.HowToBuild/windows-features-iis.png)
+![Windows Features dialog: Internet Information Services expanded, with .NET Extensibility 4.5, ASP.NET 4.5, ISAPI Extensions and ISAPI Filters ticked](https://raw.githubusercontent.com/x360ce/x360ce/0a3cfeef6c4564c6287b89ec760e7d6c92902391/docs/.HowToBuild/windows-features-iis.png)
 
 ## Install URL Rewrite Module
 
@@ -28,7 +28,7 @@ Download and launch: Microsoft Web Platform Installer 4.5
 
 Install `Server\URL Rewrite 2.0 Module`:
 
-![Web Platform Installer 4.5, Products > Server, with URL Rewrite 2.0 selected and shown as Installed](https://raw.githubusercontent.com/x360ce/x360ce/e1d654dfb398b67a9bd45b7947bd2ce89aa3fd9d/docs/.HowToBuild/web-platform-installer-url-rewrite.png)
+![Web Platform Installer 4.5, Products > Server, with URL Rewrite 2.0 selected and shown as Installed](https://raw.githubusercontent.com/x360ce/x360ce/0a3cfeef6c4564c6287b89ec760e7d6c92902391/docs/.HowToBuild/web-platform-installer-url-rewrite.png)
 
 To configure IIS to log rewritten URLs into its log files, instead of logging the original URLs requested by the HTTP client, run the following command from an elevated command prompt:
 
@@ -63,11 +63,11 @@ Control Panel > Administrative Tools:
 
 Point `Physical path` to the `x360ce.Web` folder on your computer:
 
-![Add Website dialog: site name x360ce.com, physical path D:\Projects\Racer_S\x360ce\x360ce.Web, http binding on port 80](https://raw.githubusercontent.com/x360ce/x360ce/e1d654dfb398b67a9bd45b7947bd2ce89aa3fd9d/docs/.HowToBuild/iis-add-website.png)
+![Add Website dialog: site name x360ce.com, physical path D:\Projects\Racer_S\x360ce\x360ce.Web, http binding on port 80](https://raw.githubusercontent.com/x360ce/x360ce/0a3cfeef6c4564c6287b89ec760e7d6c92902391/docs/.HowToBuild/iis-add-website.png)
 
 Select the `x360ce.com` website and update `Bindings...` by adding the `www.x360ce.com` and `localhost.x360ce.com` names:
 
-![Site Bindings dialog listing x360ce.com, www.x360ce.com and localhost.x360ce.com, all http on port 80](https://raw.githubusercontent.com/x360ce/x360ce/e1d654dfb398b67a9bd45b7947bd2ce89aa3fd9d/docs/.HowToBuild/iis-site-bindings.png)
+![Site Bindings dialog listing x360ce.com, www.x360ce.com and localhost.x360ce.com, all http on port 80](https://raw.githubusercontent.com/x360ce/x360ce/0a3cfeef6c4564c6287b89ec760e7d6c92902391/docs/.HowToBuild/iis-site-bindings.png)
 
 `localhost.x360ce.com` will be pointed to the `127.0.0.1` IP address by default.
 
@@ -98,7 +98,7 @@ Control Panel > Administrative Tools:
 4. Edit Advanced Settings...
 5. Set `Enable 32-Bit Applications` to: `true`
 
-![Application pool Advanced Settings with Enable 32-Bit Applications set to True](https://raw.githubusercontent.com/x360ce/x360ce/e1d654dfb398b67a9bd45b7947bd2ce89aa3fd9d/docs/.HowToBuild/iis-app-pool-advanced-settings.png)
+![Application pool Advanced Settings with Enable 32-Bit Applications set to True](https://raw.githubusercontent.com/x360ce/x360ce/0a3cfeef6c4564c6287b89ec760e7d6c92902391/docs/.HowToBuild/iis-app-pool-advanced-settings.png)
 
 ## Unlock web.config modules and handlers
 

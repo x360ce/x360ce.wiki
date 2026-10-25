@@ -4,7 +4,7 @@ A game made for a gamepad sends no steering force, so x360ce's centering spring 
 says what holds a real car's wheel at the centre, how strong it is, which standards measure it, and the settings on
 x360ce's Wheel tab that copy it.
 
-![How a real car centres its steering: caster and trail, aligning torque, steering axis inclination, and the torque measured at the rim at 100 km/h](https://raw.githubusercontent.com/x360ce/x360ce/0a3cfeef6c4564c6287b89ec760e7d6c92902391/docs/.attachments/x360ce-wheel-centering-forces.png)
+![How a real car centres its steering: caster and trail, aligning torque, steering axis inclination, and the torque measured at the rim at 100 km/h](https://raw.githubusercontent.com/x360ce/x360ce/82d098f039a951af4294647325f56d1e1a5f5ae3/docs/.attachments/x360ce-wheel-centering-forces.png)
 
 ## The short answer
 
@@ -115,8 +115,11 @@ Within a fifth of a percent of the travel from the centre, 1.8° on a 900° whee
 wheel can rest there. Outside it the force, Friction too, rises no steeper than the wheel can follow (see below), so
 on a G27 it reaches Friction about 9° out, and the wheel slows as it comes in instead of being thrown across the
 centre. The other side of the centre is its
-mirror. The angles are the steering wheel's, counted against **Wheel Range**, or
-against 900° when the range is left as the wheel has it.
+mirror. The angles are the steering wheel's, counted against **Wheel Range**. No wheel says what range it turns,
+so the spring needs one chosen: ticking it with the range left as it is picks 900°, which a Logitech wheel is sent.
+On any other wheel, choose the range its own software sets. Counted against a wider range than the wheel turns,
+the spring is steeper than set, and the wheel swings at its centre. Settings saved with both are counted against
+200° on a Logitech wheel, the range it powers up at, and against 900° on any other.
 
 ### Speed
 
@@ -146,7 +149,7 @@ you hold. The grey band is Friction, forces too weak to turn the wheel. The curv
 degrees round the centre, where it rises gently, so the wheel comes home from any angle and settles there without
 shaking.
 
-![The Wheel tab after Auto on a Logitech G27 at 900 degrees: the chart with the wheel resting at the centre and the red curve above the grey Friction band everywhere but the centre, the family car on the Car list, Friction 29 % set by Auto, Strength 30 %, Centre, Peak, Lightening, Damping, Speed and Wheel range, and Auto's message below](https://raw.githubusercontent.com/x360ce/x360ce/0a3cfeef6c4564c6287b89ec760e7d6c92902391/docs/.attachments/x360ce-v4-wheel-tab.png)
+![The Wheel tab after Auto on a Logitech G27 at 900 degrees: the chart with the wheel resting at the centre and the red curve above the grey Friction band everywhere but the centre, the family car on the Car list, Friction 29 % set by Auto, Strength 30 %, Centre, Peak, Lightening, Damping, Speed and Wheel range, and Auto's message below](https://raw.githubusercontent.com/x360ce/x360ce/82d098f039a951af4294647325f56d1e1a5f5ae3/docs/.attachments/x360ce-v4-wheel-tab.png)
 
 On a Logitech G27 at 900°, 26 % of the wheel's force brings it home from either stop, so Auto sets Friction to 29 %,
 and the family car's Strength of 30 % comes on top of it. Let go at either stop, the wheel was back inside Centre in

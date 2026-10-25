@@ -6,5 +6,7 @@
 - [Help.AiAssistants](Help.AiAssistants)
 - [Help.WheelCentering](Help.WheelCentering)
 - [Help.Plugins](Help.Plugins)
+- [Help.AutoHotkey](Help.AutoHotkey)
+- [Help.MemoryDump](Help.MemoryDump)
 - [HowToBuild](HowToBuild)
 - [TODO](TODO)

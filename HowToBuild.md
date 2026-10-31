@@ -18,7 +18,7 @@ Make sure that these options are also checked:
 - [v] ISAPI Extensions
 - [v] ISAPI Filters
 
-![Windows Features dialog: Internet Information Services expanded, with .NET Extensibility 4.5, ASP.NET 4.5, ISAPI Extensions and ISAPI Filters ticked](https://raw.githubusercontent.com/x360ce/x360ce/82d098f039a951af4294647325f56d1e1a5f5ae3/docs/.HowToBuild/windows-features-iis.png)
+![Windows Features dialog: Internet Information Services expanded, with .NET Extensibility 4.5, ASP.NET 4.5, ISAPI Extensions and ISAPI Filters ticked](https://raw.githubusercontent.com/x360ce/x360ce/63111e94142a5181df6e11a68c0aa98c0a857d07/docs/.HowToBuild/windows-features-iis.png)
 
 ## Install URL Rewrite Module
 
@@ -28,7 +28,7 @@ Download and launch: Microsoft Web Platform Installer 4.5
 
 Install `Server\URL Rewrite 2.0 Module`:
 
-![Web Platform Installer 4.5, Products > Server, with URL Rewrite 2.0 selected and shown as Installed](https://raw.githubusercontent.com/x360ce/x360ce/82d098f039a951af4294647325f56d1e1a5f5ae3/docs/.HowToBuild/web-platform-installer-url-rewrite.png)
+![Web Platform Installer 4.5, Products > Server, with URL Rewrite 2.0 selected and shown as Installed](https://raw.githubusercontent.com/x360ce/x360ce/63111e94142a5181df6e11a68c0aa98c0a857d07/docs/.HowToBuild/web-platform-installer-url-rewrite.png)
 
 To configure IIS to log rewritten URLs into its log files, instead of logging the original URLs requested by the HTTP client, run the following command from an elevated command prompt:
 
@@ -47,12 +47,6 @@ Check help: <http://learn.iis.net/page.aspx/517/url-rewriting-for-aspnet-web-for
 You can repair a URL Rewrite installation by using the manual installers:
 <http://www.iis.net/downloads/microsoft/url-rewrite#additionalDownloads>
 
-## URL Rewrite intellisense for Visual Studio
-
-```
-Racer_S\x360ce\x360ce.Web\Resources\Rewrite_Intellisense_VS2012\Install.bat
-```
-
 ## Configure Web Site
 
 Control Panel > Administrative Tools:
@@ -63,11 +57,11 @@ Control Panel > Administrative Tools:
 
 Point `Physical path` to the `x360ce.Web` folder on your computer:
 
-![Add Website dialog: site name x360ce.com, physical path D:\Projects\Racer_S\x360ce\x360ce.Web, http binding on port 80](https://raw.githubusercontent.com/x360ce/x360ce/82d098f039a951af4294647325f56d1e1a5f5ae3/docs/.HowToBuild/iis-add-website.png)
+![Add Website dialog: site name x360ce.com, physical path D:\Projects\Racer_S\x360ce\x360ce.Web, http binding on port 80](https://raw.githubusercontent.com/x360ce/x360ce/63111e94142a5181df6e11a68c0aa98c0a857d07/docs/.HowToBuild/iis-add-website.png)
 
 Select the `x360ce.com` website and update `Bindings...` by adding the `www.x360ce.com` and `localhost.x360ce.com` names:
 
-![Site Bindings dialog listing x360ce.com, www.x360ce.com and localhost.x360ce.com, all http on port 80](https://raw.githubusercontent.com/x360ce/x360ce/82d098f039a951af4294647325f56d1e1a5f5ae3/docs/.HowToBuild/iis-site-bindings.png)
+![Site Bindings dialog listing x360ce.com, www.x360ce.com and localhost.x360ce.com, all http on port 80](https://raw.githubusercontent.com/x360ce/x360ce/63111e94142a5181df6e11a68c0aa98c0a857d07/docs/.HowToBuild/iis-site-bindings.png)
 
 `localhost.x360ce.com` will be pointed to the `127.0.0.1` IP address by default.
 
@@ -98,7 +92,7 @@ Control Panel > Administrative Tools:
 4. Edit Advanced Settings...
 5. Set `Enable 32-Bit Applications` to: `true`
 
-![Application pool Advanced Settings with Enable 32-Bit Applications set to True](https://raw.githubusercontent.com/x360ce/x360ce/82d098f039a951af4294647325f56d1e1a5f5ae3/docs/.HowToBuild/iis-app-pool-advanced-settings.png)
+![Application pool Advanced Settings with Enable 32-Bit Applications set to True](https://raw.githubusercontent.com/x360ce/x360ce/63111e94142a5181df6e11a68c0aa98c0a857d07/docs/.HowToBuild/iis-app-pool-advanced-settings.png)
 
 ## Unlock web.config modules and handlers
 
@@ -128,7 +122,7 @@ EXEC [dbo].[Tools_FixUser] 'x360ceAdmin', 'localdev', 1
 `Web/x360ce.Web.csproj` is the one C# project in the legacy format. Every other C# project uses
 `Microsoft.NET.Sdk`.
 
-The web project is ASP.NET Web Forms and `.asmx` on `System.Web`. `Microsoft.WebApplication.targets`,
+The web project is the `.asmx` web service and the `.ashx` statistics handler on `System.Web`. `Microsoft.WebApplication.targets`,
 `.aspx` designer generation and web publish are legacy-format features. v5 keeps Web and Data
 legacy too.
 
@@ -145,8 +139,7 @@ Three routes exist:
    Visual Studio MSBuild. It is worth it only if a uniform solution matters more than avoiding a
    third-party SDK. Not tried here.
 3. **W3, rewrite on ASP.NET Core.** SoapCore serves the `.asmx` contract on the same
-   `/WebServices/x360ce.asmx` path. The `.aspx` admin pages and the `aspnet_*` membership are
-   rebuilt or dropped. Nothing else in the repository depends on the web project. It is its own
+   `/WebServices/x360ce.asmx` path. Nothing else in the repository depends on the web project. It is its own
    project and the only route that ends on a supported runtime. Plan it when the server is next
    worked on.
 

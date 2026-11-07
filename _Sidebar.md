@@ -2,6 +2,7 @@
 - [Help.v4](Help.v4)
 - [Help.v3](Help.v3)
 - [Help.ForceFeedback](Help.ForceFeedback)
+- [Help.HidHide](Help.HidHide)
 - [Help.HidGuardian](Help.HidGuardian)
 - [Help.AiAssistants](Help.AiAssistants)
 - [Help.WheelCentering](Help.WheelCentering)

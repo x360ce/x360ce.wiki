@@ -8,6 +8,6 @@
 - [Help.WheelCentering](Help.WheelCentering)
 - [Help.Plugins](Help.Plugins)
 - [Help.AutoHotkey](Help.AutoHotkey)
-- [Help.MemoryDump](Help.MemoryDump)
+- [Help.CrashDetails](Help.CrashDetails)
 - [HowToBuild](HowToBuild)
 - [TODO](TODO)

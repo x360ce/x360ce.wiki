@@ -11,6 +11,8 @@ time a release reaches `master`, so a page is changed here, never in the wiki.
 | --- | --- |
 | [Help.v4](Help.v4) | Version 4.x, which creates a virtual controller through ViGEmBus. Includes the full expressions reference. |
 | [Help.v3](Help.v3) | Version 3.x, which replaces the game's XInput library and runs from the game folder. |
+| [Help.GameSettings](Help.GameSettings) | Best settings for driving games, step by step: steering, wheel range and pedals, with tested values for each game. |
+| [Help.GtaV](Help.GtaV) | GTA V Enhanced with a wheel, step by step: mapping, pedals, wheel range, force feedback, and road feel from the game's telemetry. |
 | [Help.ForceFeedback](Help.ForceFeedback) | Which motor a game uses for what, as the Force Feedback page shows it. |
 | [Help.HidHide](Help.HidHide) | Hiding the real controller from games with HID Hide: installing and updating it, choosing what it hides, and what to do if it causes trouble. |
 | [Help.HidGuardian](Help.HidGuardian) | Removing the obsolete HID Guardian, and how to recover if keyboard and mouse stop working. |

@@ -18,7 +18,7 @@ Make sure that these options are also checked:
 - [v] ISAPI Extensions
 - [v] ISAPI Filters
 
-![Windows Features dialog: Internet Information Services expanded, with .NET Extensibility 4.5, ASP.NET 4.5, ISAPI Extensions and ISAPI Filters ticked](https://raw.githubusercontent.com/x360ce/x360ce/445c19d052b9960542166fbec6cef438640899df/docs/.HowToBuild/windows-features-iis.png)
+![Windows Features dialog: Internet Information Services expanded, with .NET Extensibility 4.5, ASP.NET 4.5, ISAPI Extensions and ISAPI Filters ticked](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.HowToBuild/windows-features-iis.png)
 
 ## Install URL Rewrite Module
 
@@ -28,7 +28,7 @@ Download and launch: Microsoft Web Platform Installer 4.5
 
 Install `Server\URL Rewrite 2.0 Module`:
 
-![Web Platform Installer 4.5, Products > Server, with URL Rewrite 2.0 selected and shown as Installed](https://raw.githubusercontent.com/x360ce/x360ce/445c19d052b9960542166fbec6cef438640899df/docs/.HowToBuild/web-platform-installer-url-rewrite.png)
+![Web Platform Installer 4.5, Products > Server, with URL Rewrite 2.0 selected and shown as Installed](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.HowToBuild/web-platform-installer-url-rewrite.png)
 
 To configure IIS to log rewritten URLs into its log files, instead of logging the original URLs requested by the HTTP client, run the following command from an elevated command prompt:
 
@@ -57,11 +57,11 @@ Control Panel > Administrative Tools:
 
 Point `Physical path` to the `x360ce.Web` folder on your computer:
 
-![Add Website dialog: site name x360ce.com, physical path D:\Projects\Racer_S\x360ce\x360ce.Web, http binding on port 80](https://raw.githubusercontent.com/x360ce/x360ce/445c19d052b9960542166fbec6cef438640899df/docs/.HowToBuild/iis-add-website.png)
+![Add Website dialog: site name x360ce.com, physical path D:\Projects\Racer_S\x360ce\x360ce.Web, http binding on port 80](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.HowToBuild/iis-add-website.png)
 
 Select the `x360ce.com` website and update `Bindings...` by adding the `www.x360ce.com` and `localhost.x360ce.com` names:
 
-![Site Bindings dialog listing x360ce.com, www.x360ce.com and localhost.x360ce.com, all http on port 80](https://raw.githubusercontent.com/x360ce/x360ce/445c19d052b9960542166fbec6cef438640899df/docs/.HowToBuild/iis-site-bindings.png)
+![Site Bindings dialog listing x360ce.com, www.x360ce.com and localhost.x360ce.com, all http on port 80](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.HowToBuild/iis-site-bindings.png)
 
 `localhost.x360ce.com` will be pointed to the `127.0.0.1` IP address by default.
 
@@ -92,7 +92,7 @@ Control Panel > Administrative Tools:
 4. Edit Advanced Settings...
 5. Set `Enable 32-Bit Applications` to: `true`
 
-![Application pool Advanced Settings with Enable 32-Bit Applications set to True](https://raw.githubusercontent.com/x360ce/x360ce/445c19d052b9960542166fbec6cef438640899df/docs/.HowToBuild/iis-app-pool-advanced-settings.png)
+![Application pool Advanced Settings with Enable 32-Bit Applications set to True](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.HowToBuild/iis-app-pool-advanced-settings.png)
 
 ## Unlock web.config modules and handlers
 
@@ -165,15 +165,15 @@ Make every schema change in this order:
 
 1. The local database.
 2. The Data project's table file, under `Data/dbo/Tables`.
-3. The model: the `MaxLength` facets in the SSDL and CSDL of `Engine/Data/x360ceModel.edmx`, and
-   the `.ssdl`, `.csdl` and `.msl` metadata files checked in beside it, which are what the build
-   embeds.
+3. The classes: run `Engine/Data/Generate-Models.ps1`. It reads the local database and writes the
+   data classes into `Engine/Data/Model/` and the web site's database context into `Web/Data/`. A
+   new table's class is also listed in `Engine/x360ce.Engine.csproj`.
 4. Build.
-5. Tests green.
+5. Tests green. `EntityFormatTest` shows what the settings files and the web service now write.
 6. Only then the live database.
 
-Either half alone loses data silently. The model truncates what the database would take, or the
-database refuses what the model passes. A round trip through the service (the `schema-4-23` tests,
+Either half alone loses data silently. The classes refuse what the database would take, or the
+database refuses what the classes pass. A round trip through the service (the `schema-4-23` tests,
 see `Tests/ReadMe.md`) is the check.
 
 Drift check: build the DACPAC with Visual Studio MSBuild and run `sqlpackage /Action:DeployReport`

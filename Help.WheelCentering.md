@@ -4,7 +4,7 @@ A game made for a gamepad sends no steering force, so x360ce's centering spring 
 says what holds a real car's wheel at the centre, how strong it is, which standards measure it, and the settings on
 x360ce's Wheel tab that copy it.
 
-![How a real car centres its steering: caster and trail, aligning torque, steering axis inclination, and the torque measured at the rim at 100 km/h](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.attachments/x360ce-wheel-centering-forces.png)
+![How a real car centres its steering: caster and trail, aligning torque, steering axis inclination, and the torque measured at the rim at 100 km/h](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-wheel-centering-forces.png)
 
 ## The short answer
 
@@ -164,7 +164,7 @@ you hold. The grey band is Friction, forces too weak to turn the wheel. The curv
 degrees round the centre, where it rises gently, so the wheel comes home from any angle and settles there without
 shaking.
 
-![The Wheel tab after Auto on a Logitech G27 at 900 degrees: the chart with the wheel resting at the centre and the red curve above the grey Friction band everywhere but the centre, the family car on the Car list, Friction 29 % set by Auto, Strength 30 %, Centre, Peak, Lightening, Damping, Speed and Wheel range, and Auto's message below](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.attachments/x360ce-v4-wheel-tab.png)
+![The Wheel tab after Auto on a Logitech G27 at 900 degrees: the chart with the wheel resting at the centre and the red curve above the grey Friction band everywhere but the centre, the family car on the Car list, Friction 29 % set by Auto, Strength 30 %, Centre, Peak, Lightening, Damping, Speed and Wheel range, and Auto's message below](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-wheel-tab.png)
 
 On a Logitech G27 at 900°, 26 % of the wheel's force brings it home from either stop, so Auto sets Friction to 29 %,
 and the family car's Strength of 30 % comes on top of it. Let go at either stop, the wheel was back inside Centre in

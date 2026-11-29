@@ -19,7 +19,7 @@ above 0.
 1. Click **Errors** on the status bar.
 2. In the **X360CE - Error Report** window, click **Send Error to X360CE**.
 
-   ![The status bar's Errors (1) opens the Error Report window (2), with Send Error to X360CE at its bottom](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.attachments/x360ce-crash-error-report.png)
+   ![The status bar's Errors (1) opens the Error Report window (2), with Send Error to X360CE at its bottom](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-crash-error-report.png)
 
 x360ce sends the report itself: there is nothing to upload.
 
@@ -32,7 +32,7 @@ Use this step when x360ce runs, but a controller is not mapped or does not work 
 3. Make the problem happen, then press **Stop Recording**. It stops by itself after 30 minutes.
 4. Press **Open Folder** to find the recording.
 
-   ![The Issues tab with Record for a bug report (1): its boxes, Start Recording and Open Folder](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.attachments/x360ce-crash-record-bug-report.png)
+   ![The Issues tab with Record for a bug report (1): its boxes, Start Recording and Open Folder](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-crash-record-bug-report.png)
 
 The recording leaves out names, folders and keys, so it can be attached to a GitHub issue as it is, or sent with step 5.
 
@@ -49,7 +49,7 @@ Use this step when x360ce closes by itself or stops responding, with no error wi
 
 3. It saves `x360ce-events.txt` on your Desktop and says how many entries it saved.
 
-   ![Windows PowerShell after the command: x360ce entries saved: 63, in x360ce-events.txt on your Desktop](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.attachments/x360ce-crash-events-powershell.png)
+   ![Windows PowerShell after the command: x360ce entries saved: 63, in x360ce-events.txt on your Desktop](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-crash-events-powershell.png)
 
 What will be included: the entries Windows wrote in the last 14 days that name x360ce, with the error and the place in
 x360ce where it stopped. They can hold your Windows user name and folder names, so send them privately (step 5).
@@ -84,7 +84,7 @@ Use this step only when the entries from step 3 do not explain the crash, or the
    It saves `x360ce-dump.zip` beside the dump, about a quarter of its size: in a test, 28 MB became 7 MB. Or
    right-click the `.dmp` file and choose **Compress to** → **ZIP File**. Send the zip in step 5.
 
-   ![File Explorer showing C:\x360ce-dumps with the dump file, about 28 MB, and its zip, about 7 MB](https://raw.githubusercontent.com/x360ce/x360ce/55582206025570ce629180883c05618fd15d039b/docs/.attachments/x360ce-crash-dump-files.png)
+   ![File Explorer showing C:\x360ce-dumps with the dump file, about 28 MB, and its zip, about 7 MB](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-crash-dump-files.png)
 
 If ProcDump says "Multiple processes match the specified name", two copies of x360ce run: close one, or put the
 **PID** of the one to dump, from Task Manager's **Details**, in place of `x360ce.exe`.

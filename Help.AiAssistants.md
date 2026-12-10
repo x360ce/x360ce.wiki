@@ -19,11 +19,11 @@ Change the device and the controller to your own. In this example, the assistant
 5. It saved, the same as **Save All**.
 6. It framed the box on your screen, with a note beside it.
 
-![The assistant's answer: the T.16000M is on Controller 2, the left stick has the corner-rounding formulas, and the stick's directions are still to be checked](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-ai-example-chat.png)
+![The assistant's answer: the T.16000M is on Controller 2, the left stick has the corner-rounding formulas, and the stick's directions are still to be checked](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-ai-example-chat.png)
 
 x360ce shows the assistant's work. The orange frame points at **Stick Axis Y** on Controller 2, which now holds `=-a2*sqrt(1-a1^2/2)`. **Stick Axis X** above it holds `=a1*sqrt(1-a2^2/2)`.
 
-![Controller 2's General page, with the assistant's frame and note on the left stick's Y formula](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-ai-example-left-stick.png)
+![Controller 2's General page, with the assistant's frame and note on the left stick's Y formula](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-ai-example-left-stick.png)
 
 ## Check the stick yourself
 
@@ -49,7 +49,7 @@ Open the **Options** tab, then its **AI** page. The example is at the top. Below
 2. **MCP Server - AI Assistant Access** lets the assistant in.
 3. **OpenAI Tunnel** lets ChatGPT on the web in. Other assistants do not need it.
 
-![The Options tab's AI page: the example at the top, then the AI Skill, MCP Server - AI Assistant Access and OpenAI Tunnel tabs](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-ai-page.png)
+![The Options tab's AI page: the example at the top, then the AI Skill, MCP Server - AI Assistant Access and OpenAI Tunnel tabs](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-ai-page.png)
 
 ## AI Skill
 
@@ -68,11 +68,11 @@ x360ce has an AI door: a Model Context Protocol (MCP) server inside the program.
 1. On the **MCP Server - AI Assistant Access** tab, tick **AI assistant access** and choose a level. **Read** only looks. **Configure** can do everything you do on the tabs, which is enough for mapping. **Administer** can also install drivers.
 2. Connect the assistant. **Copy prompt** copies everything it needs, both ways to connect included. Paste it into the assistant's chat.
 
-![The MCP Server - AI Assistant Access tab: AI assistant access ticked at the Configure level, the URL, the token, the assistant snippet, Copy prompt and Open log](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-ai-mcp-server.png)
+![The MCP Server - AI Assistant Access tab: AI assistant access ticked at the Configure level, the URL, the token, the assistant snippet, Copy prompt and Open log](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-ai-mcp-server.png)
 
 An assistant on this computer reaches the door in one of two ways.
 
-![An AI assistant on this computer starts x360ce.exe /Mcp from its MCP settings, or connects to the door's URL with the token](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-ai-direct.svg)
+![An AI assistant on this computer starts x360ce.exe /Mcp from its MCP settings, or connects to the door's URL with the token](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-ai-direct.svg)
 
 1. **An assistant that runs commands**, such as Claude Code, Codex, GitHub Copilot or Cursor. Paste the assistant snippet from this tab into its MCP settings. The assistant then starts `x360ce.exe /Mcp`, which passes its calls to the running program. It needs no token.
 2. **An assistant that connects by URL.** Give it `http://localhost:37101/mcp/` with the header `Authorization: Bearer <token>`, where the token is the one on this tab. Which port reaches what: [Ports](Help.v4#ports).
@@ -85,7 +85,7 @@ ChatGPT on the web runs on OpenAI's servers, not on your computer, so it needs a
 
 ChatGPT on the web cannot reach the door on your computer by itself. The **OpenAI Tunnel** tab opens a way in. x360ce starts OpenAI's tunnel-client, which connects out to OpenAI and brings ChatGPT's calls to the door. Nothing on the internet connects to your computer.
 
-![ChatGPT calls a tool; tunnel-client on your computer connects out to OpenAI's tunnel over HTTPS and passes the call to the x360ce door with its token](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-ai-chatgpt-tunnel.svg)
+![ChatGPT calls a tool; tunnel-client on your computer connects out to OpenAI's tunnel over HTTPS and passes the call to the x360ce door with its token](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-ai-chatgpt-tunnel.svg)
 
 The tunnel needs three things from the [OpenAI Platform](https://platform.openai.com/settings/organization/general), where you sign in with your ChatGPT account. For ChatGPT Plus or Pro, first pick **Personal** in the organization menu at the top left. Each box on the tab has a button that opens the right page.
 
@@ -95,7 +95,7 @@ The tunnel needs three things from the [OpenAI Platform](https://platform.openai
 | Admin key | **Get key** opens Admin keys. Make a new admin key. | No. It is used only to list, create and delete tunnels. |
 | API key | **Get key** opens API keys. Create a new secret key, choose **Restricted**, and allow **Tunnels: Read** and **Use**. | Yes, encrypted for your Windows account. |
 
-![The OpenAI Tunnel tab: the organization ID, admin key, tunnel ID and API key, each with its button, then Open the tunnel and what to do in ChatGPT](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-ai-tunnel.png)
+![The OpenAI Tunnel tab: the organization ID, admin key, tunnel ID and API key, each with its button, then Open the tunnel and what to do in ChatGPT](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-ai-tunnel.png)
 
 Then:
 

@@ -22,7 +22,7 @@ Yours may be elsewhere.
    `c:\SteamLibrary\steamapps\common\Grand Theft Auto V Enhanced`.
 4. Select the game in the list.
 
-   ![The Games tab, marked: 1, the Games tab; 2, Add...; 4, the GTA5_Enhanced.exe row, selected, with GTA5_Enhanced.exe - Grand Theft Auto V Enhanced in the Game box at the top](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-games-list.png)
+   ![The Games tab, marked: 1, the Games tab; 2, Add...; 4, the GTA5_Enhanced.exe row, selected, with GTA5_Enhanced.exe - Grand Theft Auto V Enhanced in the Game box at the top](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-games-list.png)
 
 The **Game** box at the top now shows `GTA5_Enhanced.exe - Grand Theft Auto V`. Every setting below is kept for
 this game alone.
@@ -33,7 +33,7 @@ this game alone.
 2. Press **Add...**, select the wheel and press **Add Selected Device**.
 3. Check that the wheel's row is ticked in **Enabled**.
 
-   ![Controller 1 with the G27 mapped, marked: 1, the Controller 1 tab; 2, Add...; 3, the wheel's Enabled box. The wheel is on Stick Axis X, the pedals on the two triggers](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-general.png)
+   ![Controller 1 with the G27 mapped, marked: 1, the Controller 1 tab; 2, Add...; 3, the wheel's Enabled box. The wheel is on Stick Axis X, the pedals on the two triggers](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-general.png)
 
 x360ce maps a G27 by itself: the wheel to the left stick, the gas pedal to the right trigger, the brake pedal to the
 left trigger, and the buttons. To change a mapping, open the list beside its name on the **General** page.
@@ -43,7 +43,7 @@ left trigger, and the buttons. To change a mapping, open the list beside its nam
 1. Open the **Left Stick** page.
 2. In **X - Horizontal Axis**, open **Apply Preset** and choose `1% DeadZone, 100% Controller Anti-DeadZone`.
 
-   ![The Left Stick page after the preset, marked: 1, the Left Stick tab; 2, Apply Preset on the X axis. Anti-Dead Zone shows 24 %](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-left-stick.png)
+   ![The Left Stick page after the preset, marked: 1, the Left Stick tab; 2, Apply Preset on the X axis. Anti-Dead Zone shows 24 %](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-left-stick.png)
 
 The car now answers the smallest turn of the wheel.
 
@@ -57,7 +57,7 @@ lightest press.
    it.
 3. In **Right Trigger** (the gas), set it to 24 % too.
 
-   ![The Triggers page, marked: 1, the Triggers tab; 2 and 3, the Anti-Dead Zone box of each trigger, 61, which is 24 %](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-triggers.png)
+   ![The Triggers page, marked: 1, the Triggers tab; 2 and 3, the Anti-Dead Zone box of each trigger, 61, which is 24 %](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-triggers.png)
 
 4. Later, in the game, stop the car and press the gas as lightly as you can.
    - The car does not move: raise **Anti-Dead Zone** by 2 % and try again.
@@ -76,7 +76,7 @@ step 4.
 4. In **Wheel range**, choose **900° - Road and sports cars**.
 5. Press **Auto** with your hands off the wheel. The wheel turns to both stops and x360ce sets **Friction**.
 
-   ![The Wheel page: Centering spring ticked, the family car, and Wheel range 900°](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-wheel.png)
+   ![The Wheel page: Centering spring ticked, the family car, and Wheel range 900°](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-wheel.png)
 
 How the centering spring works: [How a real car centres its steering wheel](Help.WheelCentering).
 
@@ -86,7 +86,7 @@ How the centering spring works: [How a real car centres its steering wheel](Help
 2. Tick **Enable**.
 3. In **Effects Type**, choose **Constant**.
 
-   ![The Force Feedback page, marked: 1, the Force Feedback tab; 2, Enable, ticked; 3, Effects Type, Constant](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-force-feedback.png)
+   ![The Force Feedback page, marked: 1, the Force Feedback tab; 2, Enable, ticked; 3, Effects Type, Constant](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-force-feedback.png)
 
 While telemetry arrives, the road and the hits come from telemetry, and the game's own rumble is not played. When no
 telemetry arrives, the game's rumble plays. If it is too strong then, lower **Strength** under **Left Motor**.
@@ -97,7 +97,7 @@ telemetry arrives, the game's rumble plays. If it is too strong then, lower **St
 2. Under the list, open the **Wheel Telemetry Games** tab, then its **GTA V** page.
 3. Read the three warnings, in yellow above the page's steps.
 
-   ![The Wheel Telemetry Games tab's GTA V page, marked: 2, the Wheel Telemetry Games tab; 3, the three warnings. Open game folder, Download, Install, Remove, Play Story Mode (no BattlEye) and Port are at the top](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-wheel-telemetry-games.png)
+   ![The Wheel Telemetry Games tab's GTA V page, marked: 2, the Wheel Telemetry Games tab; 3, the three warnings. Open game folder, Download, Install, Remove, Play Story Mode (no BattlEye) and Port are at the top](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-wheel-telemetry-games.png)
 
 4. Press **Download**, at the top of the page. x360ce gets the latest Script Hook V from
    [its author's page](https://www.dev-c.com/gtav/scripthookv/) and the latest Script Hook V .NET Enhanced from
@@ -105,7 +105,7 @@ telemetry arrives, the game's rumble plays. If it is too strong then, lower **St
    sources. Each mod's line says **Downloading…** until it is done.
 5. Check that each mod's line names the release x360ce downloaded.
 
-   ![The GTA V page after Download, marked: 4, Download; 5, each mod's line, which names the release x360ce downloaded](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-download.png)
+   ![The GTA V page after Download, marked: 4, Download; 5, each mod's line, which names the release x360ce downloaded](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-download.png)
 
 6. Leave **Port**, beside the buttons, at `37150`.
 7. Press **Install**. x360ce copies the mods and Script Hook V's `args.txt` into the game's folder, and the telemetry
@@ -113,7 +113,7 @@ telemetry arrives, the game's rumble plays. If it is too strong then, lower **St
    mode only.
 8. Check that each mod's line says **Installed** and lists its files (including `xinput1_4.dll` and `args.txt` for Script Hook V).
 
-   ![The GTA V page after Install, marked: 6, Port 37150; 7, Install; 8, each mod's line showing its installed files including xinput1_4.dll](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-install.png)
+   ![The GTA V page after Install, marked: 6, Port 37150; 7, Install; 8, each mod's line showing its installed files including xinput1_4.dll](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-install.png)
 
 x360ce does not include the mods: **Download** gets them from their authors. For GTA V Legacy, the page names
 Community Script Hook V .NET 3 instead, from
@@ -129,7 +129,7 @@ so it leaves the mods there too.
 If the **Wheel Telemetry Games** tab is missing, open **Options**, then **Plugins**, and check that the
 **WheelTelemetry.Games** row is ticked in **Enabled**.
 
-![Options, Plugins, marked: the Options tab, the Plugins page, and the Enabled box of the WheelTelemetry.Games row, ticked and Loaded](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-options-plugins.png)
+![Options, Plugins, marked: the Options tab, the Plugins page, and the Enabled box of the WheelTelemetry.Games row, ticked and Loaded](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-options-plugins.png)
 
 ## 6. Set the road feel (Optional)
 
@@ -147,12 +147,12 @@ If the **Wheel Telemetry Games** tab is missing, open **Options**, then **Plugin
 2. Press **Play Story Mode (no BattlEye)** beside the **Game** list at the top of x360ce (before **Add Game...**),
    or on the **GTA V** page. It starts `PlayGTAV.exe` in the same folder with `-nobattleye`.
 
-   ![The Game bar at the top of x360ce, marked: 2, Play Story Mode (no BattlEye) beside the Game dropdown and before Add Game...](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-play-story-mode.png)
+   ![The Game bar at the top of x360ce, marked: 2, Play Story Mode (no BattlEye) beside the Game dropdown and before Add Game...](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-play-story-mode.png)
 
 3. Load story mode and drive a car.
 4. Look at **Live Telemetry** on the **Game Telemetry** page.
 
-   ![The Game Telemetry page while a car drives, marked: 4, the Game Telemetry tab and Live Telemetry's first line, Forza Data Out - 96 km/h (50 Hz), with speed, grip, lateral G and engine RPM under it](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-game-telemetry.png)
+   ![The Game Telemetry page while a car drives, marked: 4, the Game Telemetry tab and Live Telemetry's first line, Forza Data Out - 96 km/h (50 Hz), with speed, grip, lateral G and engine RPM under it](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-game-telemetry.png)
 
 The first line names the format, the speed and the packets a second, such as `Forza Data Out - 97 km/h (50 Hz)`.
 GTA V's script sends its telemetry in Forza's format. **Waiting for game telemetry...** means nothing arrives yet:
@@ -173,7 +173,7 @@ say whether the gear is the best one.
 2. On the **GTA V** page, press **Remove**. x360ce takes the mods, `args.txt` and the telemetry script out of the
    game's folder, and keeps its copy, so **Install** needs no new download. Each mod's line names its release again.
 
-   ![The GTA V page after Remove, marked: 2, Remove. Each mod's line names the release x360ce keeps](https://raw.githubusercontent.com/x360ce/x360ce/8f6c461d0b42bbcc5f78297a28593bd51d7f2568/docs/.attachments/x360ce-v4-gta5-remove.png)
+   ![The GTA V page after Remove, marked: 2, Remove. Each mod's line names the release x360ce keeps](https://raw.githubusercontent.com/x360ce/x360ce/14082089ea86589e551bac7c43f18fe64de393ca/docs/.attachments/x360ce-v4-gta5-remove.png)
 
 3. Start GTA Online as usual. To drive story mode with telemetry again, press **Install** first.
 
